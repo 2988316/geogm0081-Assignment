@@ -1,3 +1,18 @@
+## Setup
+
+Create and activate the conda environment, which will be called `gsc`:
+
+```
+conda env create -f environment.yml
+conda activate gsc
+```
+
+Then start Jupyter Lab from the repository directory:
+
+```
+jupyter lab
+```
+
 # Data
 
 ## Included
