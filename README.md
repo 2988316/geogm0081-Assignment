@@ -1,3 +1,5 @@
+This code accompanies the paper 'How was vegetation effected by the Evros 2023 fire and to what extent has it recovered so far?' submitted for the Geospatial Scientific Computing module. It looks at the 2023 Evros fire and impact on vegetation recovery.
+
 ## Setup
 
 Create and activate the conda environment, which will be called `gsc`:
@@ -27,8 +29,9 @@ jupyter lab
 ## Not included (recreated by the notebooks)
 
 Running the notebooks in order will recreate:
- - `multispectral` directory: Landsat Collection 2 Level-2 surface reflectance (blue, green, red, NIR, SWIR1, SWIR2), two files per date, named `e_<n for north or s for south>_<date>_landsat-<8 or 9>.tif`.
- - nbr, dnbr, RGB images, ndvi, nbr transect and change in nbr and ndvi area subplots for different time periods
+ - Landsat Collection 2 Level-2 surface reflectance (blue, green, red, NIR, SWIR1, SWIR2), two files per date, named `e_<n for north or s for south>_<date>_landsat-<8 or 9>.tif`.
+ - Mosaics of the two files per date
+ - nbr, dnbr, RGB images, ndvi, nbr transect and change in nbr and ndvi area subplots for different mosaics
  - Evros Climate data plots
 
 All rasters are in UTM zone 35N (EPSG:32635) at 30 m resolution.
