@@ -34,3 +34,22 @@ Running the notebooks in order will recreate:
 All rasters are in UTM zone 35N (EPSG:32635) at 30 m resolution.
 
 Landsat data courtesy of the U.S. Geological Survey, accessed via [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
+
+
+## Usage
+
+Run the notebooks in `notebooks/` in order:
+
+1. `1-DownloadData` searches the Microsoft Planetary Computer for Landsat 8/9 imagery.
+2. `2-ProcessingandPlotting` is a folder containing several notebooks, each focusing on different research areas, 2.1 Is plotting subplots for all the time periods from the step above, with various spectral indices such as nbr, dnbr, ndvi. 2.2  and 2.3 are specifically plotting the EFFIS burn region before and after, isolating only that area to calculate burn statistics and get better visual representations
+3. `3-OtsuMethod` is a folder showing containing notebooks running the otsu methods across each of the mosaics
+4.  `3-ClimateAnalysis.ipynb` is a notebook plotting the climate data across various time scales
+
+Each notebook should be able to be run from start to finish with no further input
+
+## License
+
+Code is released under the MIT License (see `LICENSE`).
+
+
+
