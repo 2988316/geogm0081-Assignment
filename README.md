@@ -1,4 +1,4 @@
-This code accompanies the paper 'How was vegetation effected by the Evros 2023 fire and to what extent has it recovered so far?' submitted for the Geospatial Scientific Computing module. It looks at the 2023 Evros fire and impact on vegetation recovery.
+This code accompanies the paper 'How was vegetation effected by the Evros 2023 fire and to what extent has it recovered so far?' submitted for the Geospatial Scientific Computing module. It looks at the 2023 Evros fire vegetation recovery.
 
 ## Setup
 
