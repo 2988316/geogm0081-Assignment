@@ -48,7 +48,7 @@ Run the notebooks in `notebooks/` in order:
 3. `3-OtsuMethod` is a folder showing containing notebooks running the otsu methods across each of the mosaics
 4.  `3-ClimateAnalysis.ipynb` is a notebook plotting the climate data across various time scales
 
-Each notebook should be able to be run from start to finish with no further input
+Each notebook should be able to be run from start to finish with no further input, some errors came up from Windows Permissions which are usually solved by closing the notebook and miniforge and restarting the kernal.
 
 ## License
 
