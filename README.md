@@ -3,18 +3,19 @@
 ## Included
 
  - `Evros.json` – MODIS-derived perimeter of Evros Fires, downloaded from the [European Forest Fire Information System (EFFIS)](https://forest-fire.emergency.copernicus.eu/applications/data-and-services).
- - `decade.grib` – Climate data across 2023-2026, where dataset 1 is 2m Temperature and Dataset 2 is precipitation
- - 'data.grib' - Climate data from 2020-2023 
- - `timeseries/dnbr_zonal_stats.csv` – the mean and standard deviation of dNBR within the EFFIS fire perimeter on each date.
+ - The following three datasets were downloaded from the ERA-5 Climate Data Store (https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=overview). Lesson learned- do not download each time period seperately.
+ - `decade.grib` – Climate data across 2023-2026, containing 2m Temperature (K) and Total Precipitation (M)
+ - `data.grib` - Climate data from 2013-2023 with 2m Temp and precipitation in the Evros region
+ - `all_time.grib` – Full Dataset from 1950 to 2026 for temperature in the Evros region
+   
 
 ## Not included (recreated by the notebooks)
 
-GeoTIFF files are excluded by `.gitignore`. Running the notebooks in order will recreate:
+Running the notebooks in order will recreate:
+ - `multispectral` directory: Landsat Collection 2 Level-2 surface reflectance (blue, green, red, NIR, SWIR1, SWIR2), two files per date, named `e_<n for north or s for south>_<date>_landsat-<8 or 9>.tif`.
+ - nbr, dnbr, RGB images, ndvi, nbr transect and change in nbr and ndvi area subplots for different time periods
+ - Evros Climate data plots
 
- - `multispectral` directory: Landsat Collection 2 Level-2 surface reflectance (blue, green, red, NIR, SWIR1, SWIR2), one file per date, named `powys_<date>_<platform>.tif`.
- - `nbr` directory:  NBR for each date (`powys_<date>_nbr.tif`), and the standard deviation of NBR across all dates (`powys_nbr_std.tif`).
- - `dnbr` directory: dNBR for each date, relative to the 22 April 2026 pre-fire image (`powys_<date>_dnbr.tif`).
-
-All rasters are in UTM zone 30N (EPSG:32630) at 30 m resolution.
+All rasters are in UTM zone 35N (EPSG:32635) at 30 m resolution.
 
 Landsat data courtesy of the U.S. Geological Survey, accessed via [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2).
